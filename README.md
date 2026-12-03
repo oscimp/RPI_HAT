@@ -116,7 +116,7 @@ raspberrypi:~/litex_m2sdr/litex_m2sdr/software/kernel $ litex_server --pcie --pc
 tcp port: 1234
 ```
 
-On ``screen``2, with the ``csr.csv`` found in ``build/litex_m2sdr_rpi5hat_pcie_x1_white_rabbit``:
+On ``screen``2, with the ``csr.csv`` found in ``scripts/``:
 ```
 vivado:~/litex_m2sdr$ scp ./scripts/csr.csv 192.168.1.44:/tmp
 raspberrypi:~/litex_m2sdr/litex_m2sdr/software/kernel $ litex_term crossover --csr-csv /tmp/csr.csv
