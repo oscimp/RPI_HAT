@@ -188,3 +188,79 @@ liteeth0: flags=4098<BROADCAST,MULTICAST>  mtu 1500
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
         device interrupt 187  
 ```
+
+## With a Safran Zen:
+
+The Zen indicates
+```
+time  
+ * sec                     : 1796377698           (s)
+ * nsec                    : 977462192            (ns)
+
+wr0  : WR_SLAVE   locked  TX:7917   RX:27732  (SFP:BO15C3149620D    @1310nm)  
+wr1  : WR_MASTER  locked  TX:23573  RX:3902   (SFP:AXGE-3454-0531   @1490nm)  
+
+servo 
+ * Servo state             : TRACK_PHASE         
+ * Synchronization source  : wr0                 
+ * Phase tracking          : 1                   
+ * Round-trip time (mu)    : 3416328              (ps)
+ * Master-slave delay      : 1698096              (ps)
+ * Master-PHY TX delays    : 239533               (ps)
+ * Master-PHY RX delays    : 277931               (ps)
+ * Slave-PHY TX delays     : 205377               (ps)
+ * Slave-PHY RX delays     : 223309               (ps)
+ * Total link asymmetry    : 20136                (ps)
+ * fiber_asymmetry         : 40602                (ps)
+ * Clock Offset            : 3                    (ps)
+ * Update counter          : 7348                
+
+temp  
+ * temp                    : 33                   (°C)
+ * sfp.temp                : 34.839844            (°C)
+ * sfp.temp                : 0.000000             (°C)
+```
+
+and the M2SDR slave indicates 
+```
+SAWR WRPC Monitor v8.0-249-g13527cd6-dirty | Esc/q = exit; r = redraw
+
+TAI Time: 2026-12-04-09:48:40  UTC offset: 37   PLL mode: BC  state: Locked 
+---+-------------------+-------------------------+---------+---------+-----
+ # |        MAC        |       IP (source)       |    RX   |    TX   | VLAN
+---+-------------------+-------------------------+---------+---------+-----
+ 0 | 22:33:44:55:66:77 |                         |    9237 |    2623 |    0
+
+--- HAL ---|------------- PPSI ------------------------------------------------
+ Itf | Frq |  Config   | MAC of peer port  |    PTP/EXT/PDETECT States   | Pro 
+-----+-----+-----------+-------------------+-----------------------------+-----
+ wr0 | Lck | auto      | 08:00:30:6c:e2:58 | SLAVE    /IDLE      /EXT_ON | R-W 
+Pro(tocol): R-RawEth, V-VLAN, U-UDP
+
+--------------------------- Synchronization status ----------------------------
+Servo state:          White-Rabbit: TRACK_PHASE                         
+
+--- Timing parameters ---------------------------------------------------------
+meanDelay        :              372.619 ns
+delayMS          :              372.619 ns 
+delayMM          :             1186.318 ns 
+delayAsymmetry   :                0.000 ns
+delayCoefficient :   +0.000000000000000000  fpa   0
+ingressLatency   :                0.000 ns
+egressLatency    :                0.000 ns
+semistaticLatency:                3.200 ns
+offsetFromMaster :                0.001 ns
+Phase setpoint   :                4.219 ns
+Skew             :                0.000 ns
+Update counter   :                 1931 times
+Master PHY delays TX:               205.597 ns   RX:           232.282 ns 
+Slave  PHY delays TX:                 0.000 ns   RX:             3.200 ns 
+```
+
+Comparison of the 10 MHz (green) output from the WR-Zen and the 125 MHz reference clock
+driving the MMCM
+
+<img src="scope_0.png">
+
+The two phase states of the 125 MHz are due to 125/10=12.5 which is not an integer, but the
+static image when triggered on the 10 MHz proves WR is locked.
