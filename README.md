@@ -264,3 +264,13 @@ driving the MMCM
 
 The two phase states of the 125 MHz are due to 125/10=12.5 which is not an integer, but the
 static image when triggered on the 10 MHz proves WR is locked.
+
+## Current status
+
+Master | Slave | Status |  Software        |
+-------|-------|--------|------------------|
+Zen    | M2SDR |  OK    | ``litex_m2sdr``  |
+WRS    | SPECA7|  OK    | ``litex_wr_nic`` |
+Acorn  | M2SDR |  OK    | ``litex_wr_nic`` |
+WRS    | M2SDR |  NG    | ``litex_wr_nic`` |
+M2SDR  | M2SDR |  NG    | ``litex_m2sdr``  |

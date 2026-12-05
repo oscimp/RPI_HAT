@@ -5763,6 +5763,12 @@
 		(uuid "1df3fa4b-1271-4d89-a3b2-2ea3c337614e")
 	)
 	(junction
+		(at 129.032 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "204d6fec-6d6b-4c55-8c19-b2e32c4c9af0")
+	)
+	(junction
 		(at 286.004 74.168)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5817,6 +5823,12 @@
 		(uuid "4aae519e-d99f-4adf-854e-3b3185a0496f")
 	)
 	(junction
+		(at 117.602 151.892)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab328ef-2dc9-4677-8dc8-78bffc30ead8")
+	)
+	(junction
 		(at 207.264 77.978)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5833,6 +5845,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55965162-99ee-45dd-9d8f-4e122d74866e")
+	)
+	(junction
+		(at 120.904 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "561dd7a9-15f8-4576-a808-6b65a5b7a63d")
 	)
 	(junction
 		(at 229.108 143.51)
@@ -5959,6 +5977,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1fad144-1b58-4be4-9e76-1aefe5559a0f")
+	)
+	(junction
+		(at 120.904 154.432)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce55c507-5d6f-4027-a0eb-57782603b1a9")
 	)
 	(junction
 		(at 242.824 60.198)
@@ -6240,7 +6264,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.032 135.382) (xy 129.032 139.192)
+			(xy 129.032 135.382) (xy 129.032 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6270,7 +6294,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.332 154.432) (xy 121.412 154.432)
+			(xy 116.332 154.432) (xy 120.904 154.432)
 		)
 		(stroke
 			(width 0)
@@ -6460,6 +6484,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.904 137.16) (xy 117.602 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e4e85e2-baa1-4359-bf58-4904d0ffdf87")
+	)
+	(wire
+		(pts
 			(xy 151.892 154.432) (xy 154.432 154.432)
 		)
 		(stroke
@@ -6577,6 +6611,16 @@
 			(type default)
 		)
 		(uuid "36890430-193a-4135-a068-3ecb4a075d8b")
+	)
+	(wire
+		(pts
+			(xy 117.602 137.16) (xy 117.602 144.272)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36f2ce46-17e7-4862-8865-f51b0fe42f71")
 	)
 	(wire
 		(pts
@@ -6700,6 +6744,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.032 137.16) (xy 129.032 139.192)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54fc492c-ea74-4751-9364-aade87a3a633")
+	)
+	(wire
+		(pts
 			(xy 256.032 156.21) (xy 260.35 156.21)
 		)
 		(stroke
@@ -6747,6 +6801,16 @@
 			(type default)
 		)
 		(uuid "6196952f-e88e-4848-a4a2-60e7e6863e62")
+	)
+	(wire
+		(pts
+			(xy 117.602 151.892) (xy 121.412 151.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65249be7-e80f-497e-83d1-b59dd0dddaa6")
 	)
 	(wire
 		(pts
@@ -6820,6 +6884,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.904 137.16) (xy 120.904 146.812)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee62e52-39d8-4140-9386-1e5058ac2b06")
+	)
+	(wire
+		(pts
 			(xy 143.256 216.154) (xy 149.606 216.154)
 		)
 		(stroke
@@ -6867,6 +6941,16 @@
 			(type default)
 		)
 		(uuid "7473b371-772f-4455-bd8f-9de6435f0a41")
+	)
+	(wire
+		(pts
+			(xy 120.904 154.432) (xy 121.412 154.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "753e6411-b534-4132-98be-560e854cb521")
 	)
 	(wire
 		(pts
@@ -6940,7 +7024,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.332 151.892) (xy 121.412 151.892)
+			(xy 116.332 151.892) (xy 117.602 151.892)
 		)
 		(stroke
 			(width 0)
@@ -6967,6 +7051,16 @@
 			(type default)
 		)
 		(uuid "89fa0ccc-f302-4ba0-90f8-b0c8c070ea83")
+	)
+	(wire
+		(pts
+			(xy 129.032 137.16) (xy 120.904 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b55f810-86f0-4554-a853-640e09816567")
 	)
 	(wire
 		(pts
@@ -11540,6 +11634,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 120.904 150.622 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60586661-a2c6-4949-bd7b-22ea8c338ff1")
+		(property "Reference" "R12"
+			(at 121.412 146.812 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4k7"
+			(at 122.174 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 122.682 150.622 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.904 150.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 120.904 150.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b130b329-4587-47c8-834f-22f947cb2a00")
+		)
+		(pin "2"
+			(uuid "83dc3d4b-cce2-4552-9ff5-b9a30e8e30cb")
+		)
+		(instances
+			(project "RPI5-CFE-Hat"
+				(path "/cbb568dd-e6d3-4216-8ea9-0b34c3e5d5a1"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
 		(at 235.204 62.738 0)
 		(mirror y)
@@ -13424,7 +13599,7 @@
 				)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "470"
 			(at 197.866 202.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15030,6 +15205,87 @@
 			(project "RPI5-CFE-Hat"
 				(path "/cbb568dd-e6d3-4216-8ea9-0b34c3e5d5a1"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 117.602 148.082 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8a65e1d-e850-43d7-8962-3f59c407ab2b")
+		(property "Reference" "R11"
+			(at 112.776 146.558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4k7"
+			(at 113.03 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 119.38 148.082 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 117.602 148.082 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 117.602 148.082 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab122efb-0fab-43bc-87a4-45fd91c49ca6")
+		)
+		(pin "2"
+			(uuid "95162972-60b7-4023-8555-507cc616cbfc")
+		)
+		(instances
+			(project "RPI5-CFE-Hat"
+				(path "/cbb568dd-e6d3-4216-8ea9-0b34c3e5d5a1"
+					(reference "R11")
 					(unit 1)
 				)
 			)
