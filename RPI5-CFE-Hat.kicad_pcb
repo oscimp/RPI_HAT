@@ -9464,7 +9464,7 @@
 		(property "Reference" "R15"
 			(at 3.2975 0 0)
 			(layer "F.SilkS")
-			(uuid "1f23b35a-3ddb-444b-a1dd-fb4b94fcf353")
+			(uuid "9df445e4-1233-49df-8db1-356b022d2c8b")
 			(effects
 				(font
 					(size 1 1)
@@ -9476,7 +9476,7 @@
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "869dbc2c-190a-4270-966a-058ceba93639")
+			(uuid "122118c0-fad4-4334-acb4-c87c7b442c74")
 			(effects
 				(font
 					(size 1 1)
@@ -9488,7 +9488,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08c6243d-2f55-47fc-9879-f3b2c60f46fd")
+			(uuid "2903ab96-dcda-49dd-8fff-bb0bdec4fdde")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9500,7 +9500,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5dfa2114-8a46-472e-a956-e753a51785b0")
+			(uuid "f1f327b7-561a-4fb0-a015-e2a0e2e508ab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14862,7 +14862,7 @@
 		(uuid "42aa7aa4-a028-4a1d-a0c9-569f1bdfe2e9")
 	)
 	(via
-		(at 138.7 61.1)
+		(at 137.1 61)
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -17223,20 +17223,20 @@
 		(uuid "ff0ab6ed-5226-4e42-bb71-7cc1cb73e9ca")
 	)
 	(segment
+		(start 139.2 61.6)
+		(end 119.2 41.6)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "PCIE_PWR_EN")
+		(uuid "017fa034-d25e-44d5-93ce-8ef25b5d2639")
+	)
+	(segment
 		(start 184.0975 59.3025)
 		(end 184.2 59.2)
 		(width 0.127)
 		(layer "F.Cu")
 		(net "PCIE_PWR_EN")
 		(uuid "04d32afc-a547-49a2-a18d-515ab03d60c5")
-	)
-	(segment
-		(start 138.1 61.6)
-		(end 137.9 61.4)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "PCIE_PWR_EN")
-		(uuid "0783d3f9-6f77-4b94-8fed-7e9966d52c00")
 	)
 	(segment
 		(start 119.101819 37.061119)
@@ -17255,36 +17255,12 @@
 		(uuid "4294d8b1-c9ee-4368-a00b-055019a9f97b")
 	)
 	(segment
-		(start 137.9 61.4)
-		(end 137.9 60.4)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "PCIE_PWR_EN")
-		(uuid "4bd947a7-3112-4784-8c6c-60c85ac39f52")
-	)
-	(segment
-		(start 184.2 59.2)
-		(end 177.55 59.2)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "PCIE_PWR_EN")
-		(uuid "51c4fc48-9762-425d-b0d5-b2df4c756250")
-	)
-	(segment
 		(start 119.6692 35.65)
 		(end 119.6192 35.7)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "PCIE_PWR_EN")
 		(uuid "5e710e63-8e7c-4b2b-97dc-a8b273b1dd43")
-	)
-	(segment
-		(start 177.55 59.2)
-		(end 175.15 61.6)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "PCIE_PWR_EN")
-		(uuid "60697746-af93-420b-bcd0-5e75bb04c183")
 	)
 	(segment
 		(start 119.101819 36.406671)
@@ -17303,20 +17279,28 @@
 		(uuid "8e2084f2-456c-4a1d-af48-f2240ddd70fe")
 	)
 	(segment
-		(start 175.15 61.6)
-		(end 138.1 61.6)
+		(start 177.55 59.2)
+		(end 175.15 61.6)
 		(width 0.127)
 		(layer "F.Cu")
 		(net "PCIE_PWR_EN")
-		(uuid "9b58b17a-d424-4596-b64c-c2d3e05eb31b")
+		(uuid "91fdf8fc-a17a-4b72-976d-c00b1f5916c0")
 	)
 	(segment
-		(start 137.9 60.4)
-		(end 119.1 41.6)
+		(start 175.15 61.6)
+		(end 139.2 61.6)
 		(width 0.127)
 		(layer "F.Cu")
 		(net "PCIE_PWR_EN")
-		(uuid "a561a412-22a0-4e1d-b51e-ea3e6c7d6f29")
+		(uuid "c5e180d0-894c-4315-9faf-858fc131a0f7")
+	)
+	(segment
+		(start 184.2 59.2)
+		(end 177.55 59.2)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "PCIE_PWR_EN")
+		(uuid "cae174df-2541-4147-b128-7aecbebaa038")
 	)
 	(segment
 		(start 119.6192 36.6093)
@@ -17325,6 +17309,14 @@
 		(layer "F.Cu")
 		(net "PCIE_PWR_EN")
 		(uuid "d86c927d-2a18-4114-8678-ea4e435ec69b")
+	)
+	(segment
+		(start 119.2 41.6)
+		(end 119.1 41.6)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "PCIE_PWR_EN")
+		(uuid "e72b8238-6217-4cdb-bd86-82beb441d43f")
 	)
 	(segment
 		(start 184.0975 60.6)

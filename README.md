@@ -267,10 +267,14 @@ static image when triggered on the 10 MHz proves WR is locked.
 
 ## Current status
 
-Master | Slave | Status |  Software        |
--------|-------|--------|------------------|
-Zen    | M2SDR |  OK    | ``litex_m2sdr``  |
-WRS    | SPECA7|  OK    | ``litex_wr_nic`` |
-Acorn  | M2SDR |  OK    | ``litex_wr_nic`` |
-WRS    | M2SDR |  NG    | ``litex_wr_nic`` |
-M2SDR  | M2SDR |  NG    | ``litex_m2sdr``  |
+Master | Slave | Status |  Software        | Note |
+-------|-------|--------|------------------|------|
+Zen    | M2SDR |  OK    | ``litex_m2sdr``  |      |
+WRS    | SPECA7|  OK    | ``litex_wr_nic`` |      |
+Acorn  | M2SDR |  OK    | ``litex_wr_nic`` |      |
+WRS    | M2SDR |  NG    | ``litex_wr_nic`` |  1   |
+M2SDR  | M2SDR |  NG    | ``litex_m2sdr``  |  2   |
+
+Note 1: RX on M2SDR remains to 0, no packet received. TX increments
+
+Note 2: switching a M2SDR from slave to master stops TX from incrementing
