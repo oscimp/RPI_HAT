@@ -265,6 +265,37 @@ driving the MMCM
 The two phase states of the 125 MHz are due to 125/10=12.5 which is not an integer, but the
 static image when triggered on the 10 MHz proves WR is locked.
 
+## JTAG programming from the Raspberry Pi
+
+Connecting and disconnecting the JTAG programming cable to flash the gateware of the M2SDR 
+from the baseboard-mini is very annoying. The Raspberry Pi can act as a JTAG programmer
+
+By connecting
+
+JTAG  | Pi5GPIO | Pin| Voltage|
+------|---------|----|--------|
+2(TDI)|GPIO26   |37  |	3.3V  |
+4(TDO)|GPIO24   |18  |	3.3V  |
+3(TMS)|GPIO27   |13  |	3.3V  |
+5(TCK)|GPIO25   |22  |	3.3V  |
+6(GND)|GND	| 39 |        |
+
+according to https://github.com/enjoy-digital/litex-acorn-baseboard/blob/master/hardware/README.md
+we obtain
+
+```
+raspberrypi:~ $ openFPGALoader -c libgpiod --pins 26:24:25:27 --detect
+empty
+index 0:
+        idcode 0x3636093
+        manufacturer xilinx
+        family artix a7 200t
+        model  xc7a200
+        irlength 6
+```
+
+<img src="IMG_20261209_100325_593.jpg">
+
 ## Current status
 
 Master | Slave | Status |  Software        | Note |
@@ -278,3 +309,4 @@ M2SDR  | M2SDR |  NG    | ``litex_m2sdr``  |  2   |
 Note 1: RX on M2SDR remains to 0, no packet received. TX increments
 
 Note 2: switching a M2SDR from slave to master stops TX from incrementing
+

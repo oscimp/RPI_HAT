@@ -6110,7 +6110,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "JTAG  Pi5GPIO  Pin Voltage\n2(TDI) GPIO26   37	3.3V\n4(TDO) GPIO24  18	3.3V\n3(TMS) GPIO27  13	3.3V\n5(TCK) GPIO25  22	3.3V\n6(GND) GND	 39  \nhttps://hackaday.io/project/202585-wi-fi-router-autopsy/log/239494-chapter-3-jtag\nhttps://github.com/enjoy-digital/litex-acorn-baseboard/blob/master/hardware/README.md\n\nconfig.txt:\nenable_jtag_gpio=1\ngpio=22-27=a4"
+	(text "JTAG  Pi5GPIO  Pin Voltage\n2(TDI) GPIO26   37	3.3V\n4(TDO) GPIO24  18	3.3V\n3(TMS) GPIO27  13	3.3V\n5(TCK) GPIO25  22	3.3V\n6(GND) GND	 39  \nhttps://github.com/enjoy-digital/litex-acorn-baseboard/blob/master/hardware/README.md\nhttps://github.com/trabucayre/openFPGALoader/issues/230"
 		(exclude_from_sim no)
 		(at 259.08 48.006 0)
 		(effects
@@ -12051,7 +12051,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 303.784 49.276 0)
+			(at 305.816 45.466 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
