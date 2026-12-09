@@ -293,6 +293,14 @@ index 0:
         model  xc7a200
         irlength 6
 ```
+and to flash the gateware:
+```
+raspberrypi$ time openFPGALoader -c libgpiod --pins 26:24:25:27 --fpga-part xc7a200tsbg484 --freq 20e6 -f litex_m2sdr_rpi5hat_pcie_x1_white_rabbit.bin 
+
+real    2m34.946s
+user    0m18.864s
+sys     2m16.077s
+```
 
 <img src="IMG_20261209_100325_593.jpg">
 
