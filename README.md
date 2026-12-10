@@ -307,6 +307,7 @@ sys     2m16.077s
 ## Point to point communication (no WRS)
 
 Change the MAC (``mac set 11:22:33:44:55:66`` on one board), change the
-mode to master (``mode master``) and wait for WR to lock:
+mode to master (``mode master``) and wait for WR to lock. possibly stopping
+and restarting ptp to negotiate (``ptp stop`` and ``ptp start``):
 
 <img src="2026-12-10-061606_2704x1050_scrot.png">
